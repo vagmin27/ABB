@@ -1,0 +1,76 @@
+.telemetry-card {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.telemetry-card.shutdown {
+  opacity: 0.7;
+  border-color: var(--critical);
+}
+
+.telemetry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-soft);
+  padding-bottom: 0.5rem;
+}
+
+.machine-name {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--text);
+  letter-spacing: 0.1em;
+}
+
+.badge-critical {
+  background: rgba(239, 68, 68, 0.2);
+  color: var(--critical);
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: bold;
+  border: 1px solid var(--critical);
+}
+
+.telemetry-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--surface-soft);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-sm);
+}
+
+.metric-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+}
+
+.metric-value-container {
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+}
+
+.metric-value {
+  font-family: monospace;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.text-primary { color: var(--primary); text-shadow: var(--primary-glow); }
+
+.metric-unit {
+  font-size: 0.7rem;
+  color: var(--text-subtle);
+}

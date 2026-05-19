@@ -1,0 +1,52 @@
+.scada-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+.scada-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-bottom: 2px solid var(--primary);
+}
+
+.cyber-text {
+  color: var(--primary);
+  text-shadow: var(--primary-glow);
+  font-family: var(--font);
+  letter-spacing: 0.1em;
+  margin: 0;
+}
+
+.scada-status-row {
+  display: flex;
+  gap: 2rem;
+}
+
+.scada-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+  flex-grow: 1;
+  overflow: hidden;
+}
+
+.telemetry-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  overflow-y: auto;
+  padding-right: 1rem;
+}
+
+.ai-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  overflow-y: auto;
+}

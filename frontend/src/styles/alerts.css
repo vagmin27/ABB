@@ -1,0 +1,86 @@
+/* alerts.css */
+.alert-panel-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.alert-panel-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.alert-pulse-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--warning);
+  animation: pulse 1.5s infinite;
+}
+
+.alert-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.alert-item {
+  padding: 1rem;
+  cursor: pointer;
+  border-left-width: 4px;
+}
+
+.alert-item.critical {
+  border-left-color: var(--critical);
+}
+
+.alert-item.warning {
+  border-left-color: var(--warning);
+}
+
+.alert-item-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.alert-icon {
+  color: inherit;
+}
+
+.alert-id {
+  font-weight: bold;
+  color: var(--text);
+}
+
+.alert-time {
+  margin-left: auto;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.alert-item-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.alert-source {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.alert-copilot-preview {
+  font-size: 0.85rem;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 0.5rem;
+  border-radius: var(--radius-sm);
+  margin-top: 0.5rem;
+}

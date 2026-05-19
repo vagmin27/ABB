@@ -1,0 +1,20 @@
+/* glasscard.css */
+.glass-card {
+  background: rgba(17, 24, 36, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+  background: rgba(17, 24, 36, 0.85);
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: var(--shadow);
+}
+
+.glass-card.glow {
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+}

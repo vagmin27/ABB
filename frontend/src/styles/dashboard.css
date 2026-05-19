@@ -1,0 +1,70 @@
+/* dashboard.css */
+.dashboard-grid {
+  display: flex;
+  height: calc(100vh - 72px);
+  overflow: hidden;
+}
+
+.dashboard-center {
+  flex: 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-right {
+  width: 400px;
+  background: var(--surface);
+  border-left: 1px solid var(--border);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.voice-copilot-widget {
+  position: absolute;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.voice-btn {
+  background: var(--surface-strong);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  color: var(--primary);
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: all 0.2s ease;
+}
+
+.voice-btn:hover {
+  transform: scale(1.05);
+}
+
+.voice-btn.listening {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--critical);
+  border-color: var(--critical);
+  animation: pulse 1.5s infinite;
+}
+
+.voice-transcript {
+  background: var(--surface-strong);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 0.9rem;
+  box-shadow: var(--shadow);
+  max-width: 250px;
+}

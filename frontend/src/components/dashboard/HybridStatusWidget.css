@@ -1,0 +1,33 @@
+.hybrid-status {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+}
+
+.glow-ai { box-shadow: var(--primary-glow); border-color: var(--primary); }
+.glow-rule { box-shadow: var(--warning-glow); border-color: var(--warning); }
+.glow-manual { box-shadow: var(--secondary-glow); border-color: var(--secondary); }
+
+.status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dot-ai { background-color: var(--primary); box-shadow: var(--primary-glow); }
+.dot-rule { background-color: var(--warning); box-shadow: var(--warning-glow); }
+.dot-manual { background-color: var(--secondary); box-shadow: var(--secondary-glow); }
+
+.status-text {
+  font-weight: bold;
+  font-family: var(--font);
+  letter-spacing: 0.05em;
+  color: var(--text);
+}

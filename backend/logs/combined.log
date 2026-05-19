@@ -1,0 +1,143 @@
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:18"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"PUMP_01","pressure":125.73677716629938,"temperature":66.61510077763894,"timestamp":"2026-05-19T06:13:18.475Z","vibration":2.4951827897381564},"timestamp":"2026-05-19 11:43:18"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:18"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:18"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"MOTOR_02","pressure":0,"temperature":79.88371629307377,"timestamp":"2026-05-19T06:13:18.477Z","vibration":5.247289568185037},"timestamp":"2026-05-19 11:43:18"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:18"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"COMPRESSOR_B","pressure":203.56232838519642,"temperature":72.57999856188232,"timestamp":"2026-05-19T06:13:18.477Z","vibration":3.4504661625293336},"timestamp":"2026-05-19 11:43:18"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:20"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:20"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:20"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"MOTOR_02","pressure":0,"temperature":78.60786347964307,"timestamp":"2026-05-19T06:13:20.482Z","vibration":4.9790102127926215},"timestamp":"2026-05-19 11:43:20"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:20"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"COMPRESSOR_B","pressure":193.43338337672017,"temperature":68.2158570363287,"timestamp":"2026-05-19T06:13:20.482Z","vibration":3.51572798096743},"timestamp":"2026-05-19 11:43:20"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:22"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"PUMP_01","pressure":125.01643842188389,"temperature":66.67875593598649,"timestamp":"2026-05-19T06:13:22.492Z","vibration":2.5088305659680703},"timestamp":"2026-05-19 11:43:22"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:22"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:22"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"MOTOR_02","pressure":0,"temperature":76.07475216293128,"timestamp":"2026-05-19T06:13:22.492Z","vibration":4.823465692227766},"timestamp":"2026-05-19 11:43:22"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:22"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"COMPRESSOR_B","pressure":192.09513963586855,"temperature":70.39249437443945,"timestamp":"2026-05-19T06:13:22.492Z","vibration":3.650439127384961},"timestamp":"2026-05-19 11:43:22"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:24"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:24"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:24"}
+{"level":"warn","message":"Rule Engine detected anomaly: Temperature out of bounds. Pressure out of bounds. ","sensorData":{"id":"MOTOR_02","pressure":0,"temperature":82.72522903273696,"timestamp":"2026-05-19T06:13:24.500Z","vibration":5.207983480896972},"timestamp":"2026-05-19 11:43:24"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:24"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"COMPRESSOR_B","pressure":198.9200629117681,"temperature":72.30612499371321,"timestamp":"2026-05-19T06:13:24.500Z","vibration":3.5799398729585263},"timestamp":"2026-05-19 11:43:24"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:26"}
+{"level":"warn","message":"Rule Engine detected anomaly: Temperature out of bounds. Pressure out of bounds. ","sensorData":{"id":"PUMP_01","pressure":178.86069373348772,"temperature":103.7523006099918,"timestamp":"2026-05-19T06:13:26.505Z","vibration":4.0651928657724445},"timestamp":"2026-05-19 11:43:26"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:26"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:26"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"MOTOR_02","pressure":0,"temperature":78.55461738619354,"timestamp":"2026-05-19T06:13:26.505Z","vibration":5.193519786616973},"timestamp":"2026-05-19 11:43:26"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:26"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"COMPRESSOR_B","pressure":202.0595925321724,"temperature":73.16340497606976,"timestamp":"2026-05-19T06:13:26.505Z","vibration":3.3650882613192223},"timestamp":"2026-05-19 11:43:26"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:28"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"PUMP_01","pressure":121.75477169982886,"temperature":66.16597574744465,"timestamp":"2026-05-19T06:13:28.514Z","vibration":2.5513326446616924},"timestamp":"2026-05-19 11:43:28"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:28"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:28"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"MOTOR_02","pressure":0,"temperature":78.43494027569166,"timestamp":"2026-05-19T06:13:28.515Z","vibration":4.820828313813553},"timestamp":"2026-05-19 11:43:28"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:28"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"COMPRESSOR_B","pressure":206.49626956655788,"temperature":66.75519528040176,"timestamp":"2026-05-19T06:13:28.515Z","vibration":3.352655873541224},"timestamp":"2026-05-19 11:43:28"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:30"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:30"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:30"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"MOTOR_02","pressure":0,"temperature":30.220169517420764,"timestamp":"2026-05-19T06:13:30.516Z","vibration":1.8653590571872631},"timestamp":"2026-05-19 11:43:30"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:30"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"COMPRESSOR_B","pressure":195.12347301017817,"temperature":70.32039714115257,"timestamp":"2026-05-19T06:13:30.516Z","vibration":3.412338571071661},"timestamp":"2026-05-19 11:43:30"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:32"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"PUMP_01","pressure":122.34371052320827,"temperature":66.2730831411799,"timestamp":"2026-05-19T06:13:32.521Z","vibration":2.5788927622003355},"timestamp":"2026-05-19 11:43:32"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:32"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:32"}
+{"level":"warn","message":"Rule Engine detected anomaly: Temperature out of bounds. Pressure out of bounds. ","sensorData":{"id":"MOTOR_02","pressure":0,"temperature":80.81460323641605,"timestamp":"2026-05-19T06:13:32.521Z","vibration":5.177939551715247},"timestamp":"2026-05-19 11:43:32"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:32"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"COMPRESSOR_B","pressure":194.80098518362058,"temperature":71.14255933490293,"timestamp":"2026-05-19T06:13:32.521Z","vibration":3.5531586848312253},"timestamp":"2026-05-19 11:43:32"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:34"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:34"}
+{"level":"warn","message":"Rule Engine detected anomaly: Temperature out of bounds. Pressure out of bounds. ","sensorData":{"id":"MOTOR_02","pressure":0,"temperature":83.30241759826599,"timestamp":"2026-05-19T06:13:34.524Z","vibration":4.9343082604943564},"timestamp":"2026-05-19 11:43:34"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:34"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:34"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"COMPRESSOR_B","pressure":202.5749772846936,"temperature":73.35817202289229,"timestamp":"2026-05-19T06:13:34.524Z","vibration":3.5522493594446227},"timestamp":"2026-05-19 11:43:34"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:36"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:36"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:36"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"MOTOR_02","pressure":0,"temperature":77.76530549292137,"timestamp":"2026-05-19T06:13:36.531Z","vibration":4.975688875076122},"timestamp":"2026-05-19 11:43:36"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:36"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"COMPRESSOR_B","pressure":196.28624940853715,"temperature":72.77096230614077,"timestamp":"2026-05-19T06:13:36.531Z","vibration":3.52174842123589},"timestamp":"2026-05-19 11:43:36"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:38"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:38"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:38"}
+{"level":"warn","message":"Rule Engine detected anomaly: Temperature out of bounds. Pressure out of bounds. ","sensorData":{"id":"MOTOR_02","pressure":0,"temperature":80.54445264721585,"timestamp":"2026-05-19T06:13:38.533Z","vibration":4.902046374418691},"timestamp":"2026-05-19 11:43:38"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:38"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"COMPRESSOR_B","pressure":190.36929758060325,"temperature":72.9078059627244,"timestamp":"2026-05-19T06:13:38.533Z","vibration":3.6365528187565697},"timestamp":"2026-05-19 11:43:38"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:40"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:40"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:40"}
+{"level":"warn","message":"Rule Engine detected anomaly: Temperature out of bounds. Pressure out of bounds. ","sensorData":{"id":"MOTOR_02","pressure":0,"temperature":81.0755825091544,"timestamp":"2026-05-19T06:13:40.533Z","vibration":4.822458650127129},"timestamp":"2026-05-19 11:43:40"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:43:40"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"COMPRESSOR_B","pressure":206.27037660034674,"temperature":71.76158020231803,"timestamp":"2026-05-19T06:13:40.533Z","vibration":3.392393862683728},"timestamp":"2026-05-19 11:43:40"}
+{"level":"info","message":"GET /api/system/health 200 288 - 10.468 ms","timestamp":"2026-05-19 11:50:53"}
+{"level":"info","message":"GET /api/system/health 200 288 - 1.756 ms","timestamp":"2026-05-19 11:50:53"}
+{"level":"info","message":"GET /api/system/health 200 288 - 1.725 ms","timestamp":"2026-05-19 11:50:58"}
+{"level":"info","message":"GET /api/system/health 200 287 - 1.114 ms","timestamp":"2026-05-19 11:51:03"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.449 ms","timestamp":"2026-05-19 11:51:08"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.635 ms","timestamp":"2026-05-19 11:51:13"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.715 ms","timestamp":"2026-05-19 11:51:18"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.754 ms","timestamp":"2026-05-19 11:51:23"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.967 ms","timestamp":"2026-05-19 11:51:28"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.464 ms","timestamp":"2026-05-19 11:51:33"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.803 ms","timestamp":"2026-05-19 11:51:39"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.590 ms","timestamp":"2026-05-19 11:51:44"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.808 ms","timestamp":"2026-05-19 11:51:49"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.365 ms","timestamp":"2026-05-19 11:51:54"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.445 ms","timestamp":"2026-05-19 11:51:59"}
+{"level":"info","message":"GET /api/system/health 200 287 - 0.365 ms","timestamp":"2026-05-19 11:52:04"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.641 ms","timestamp":"2026-05-19 11:52:09"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.620 ms","timestamp":"2026-05-19 11:52:13"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.390 ms","timestamp":"2026-05-19 11:52:13"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.351 ms","timestamp":"2026-05-19 11:52:18"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.279 ms","timestamp":"2026-05-19 11:52:23"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.322 ms","timestamp":"2026-05-19 11:52:28"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.264 ms","timestamp":"2026-05-19 11:52:33"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.285 ms","timestamp":"2026-05-19 11:52:38"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.537 ms","timestamp":"2026-05-19 11:52:43"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.248 ms","timestamp":"2026-05-19 11:52:48"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.372 ms","timestamp":"2026-05-19 11:52:53"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.444 ms","timestamp":"2026-05-19 11:52:58"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.406 ms","timestamp":"2026-05-19 11:53:03"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.265 ms","timestamp":"2026-05-19 11:53:08"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.444 ms","timestamp":"2026-05-19 11:53:13"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.337 ms","timestamp":"2026-05-19 11:53:18"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.440 ms","timestamp":"2026-05-19 11:53:23"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.291 ms","timestamp":"2026-05-19 11:53:54"}
+{"level":"info","message":"GET /api/system/health 200 286 - 0.439 ms","timestamp":"2026-05-19 11:54:54"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.557 ms","timestamp":"2026-05-19 11:55:54"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.527 ms","timestamp":"2026-05-19 11:56:12"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.256 ms","timestamp":"2026-05-19 11:56:13"}
+{"level":"info","message":"GET /api/system/health 200 288 - 0.378 ms","timestamp":"2026-05-19 11:56:18"}
+{"error":"read ECONNRESET","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:56:37"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"PUMP_01","pressure":124.07467029888222,"temperature":67.61466347801708,"timestamp":"2026-05-19T06:26:37.268Z","vibration":2.386411375799262},"timestamp":"2026-05-19 11:56:37"}
+{"error":"read ECONNRESET","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:56:37"}
+{"error":"read ECONNRESET","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:56:37"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"MOTOR_02","pressure":0,"temperature":77.59395407521941,"timestamp":"2026-05-19T06:26:37.268Z","vibration":4.970448071455101},"timestamp":"2026-05-19 11:56:37"}
+{"error":"read ECONNRESET","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:56:37"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"COMPRESSOR_B","pressure":193.49186046648552,"temperature":71.54143230778693,"timestamp":"2026-05-19T06:26:37.268Z","vibration":3.665554499669145},"timestamp":"2026-05-19 11:56:37"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:56:39"}
+{"level":"warn","message":"Rule Engine detected anomaly: Pressure out of bounds. ","sensorData":{"id":"PUMP_01","pressure":120.67088238908168,"temperature":66.89291303221975,"timestamp":"2026-05-19T06:26:39.282Z","vibration":2.538915928814904},"timestamp":"2026-05-19 11:56:39"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:56:39"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:56:39"}
+{"level":"warn","message":"Rule Engine detected anomaly: Temperature out of bounds. Pressure out of bounds. ","sensorData":{"id":"MOTOR_02","pressure":0,"temperature":80.35399342641333,"timestamp":"2026-05-19T06:26:39.282Z","vibration":5.080146820050874},"timestamp":"2026-05-19 11:56:39"}
+{"error":"","level":"error","message":"Error communicating with AI Layer. Falling back to Rule Engine.","timestamp":"2026-05-19 11:56:39"}
+{"level":"warn","message":"Rule Engine detected anomaly: Temperature out of bounds. Pressure out of bounds. ","sensorData":{"id":"COMPRESSOR_B","pressure":316.15214383814015,"temperature":116.81118788178513,"timestamp":"2026-05-19T06:26:39.282Z","vibration":5.471009902460963},"timestamp":"2026-05-19 11:56:39"}
+{"level":"info","message":"GET /api/system/health 200 286 - 3.497 ms","timestamp":"2026-05-19 12:05:27"}
+{"level":"info","message":"GET /api/system/health 200 287 - 0.488 ms","timestamp":"2026-05-19 12:05:27"}
+{"level":"info","message":"GET /api/system/health 200 286 - 0.557 ms","timestamp":"2026-05-19 12:05:32"}
+{"level":"info","message":"GET /api/system/health 200 287 - 0.348 ms","timestamp":"2026-05-19 12:05:37"}
+{"level":"info","message":"GET /api/system/health 200 287 - 0.441 ms","timestamp":"2026-05-19 12:05:42"}
+{"level":"info","message":"GET /api/system/health 200 287 - 0.361 ms","timestamp":"2026-05-19 12:05:47"}
+{"level":"info","message":"GET /api/system/health 200 287 - 0.532 ms","timestamp":"2026-05-19 12:05:52"}
+{"level":"info","message":"GET /api/system/health 200 287 - 0.709 ms","timestamp":"2026-05-19 12:05:57"}
+{"level":"info","message":"GET /api/system/health 200 287 - 0.719 ms","timestamp":"2026-05-19 12:06:02"}
+{"level":"info","message":"GET /api/system/health 200 287 - 0.588 ms","timestamp":"2026-05-19 12:06:07"}
+{"level":"info","message":"GET /api/system/health 200 287 - 0.485 ms","timestamp":"2026-05-19 12:06:12"}
+{"level":"info","message":"GET /api/system/health 200 287 - 0.300 ms","timestamp":"2026-05-19 12:06:12"}
+{"level":"info","message":"GET /api/system/health 200 287 - 0.510 ms","timestamp":"2026-05-19 12:06:17"}
